@@ -1,0 +1,6 @@
+@Dotnet.MassTransit.RabbitMq_HostAddress = http://localhost:5225
+
+GET {{Dotnet.MassTransit.RabbitMq_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
